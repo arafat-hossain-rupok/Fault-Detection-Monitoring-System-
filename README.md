@@ -1,2 +1,16 @@
-# Fault-Detection-Monitoring-System-
-Our project focuses on real-time fault detection in transmission lines using smart sensors and microcontroller-based monitoring.  🔹 Features: ✔️ LED indication for fault phases ✔️ Buzzer alarm for instant alert ✔️ I2C LCD for fault type &amp; location display ✔️ GPS for fault coordinates tracking 
+# Fault Detection and Monitoring System
+
+## Objective
+To detect and monitor faults in electrical systems and ensure safe and reliable operation.
+
+## Features
+- Fault detection
+- Real-time monitoring
+- Improved system reliability
+
+## Tools Used
+- MATLAB / Simulink (if applicable)
+- Sensors / Hardware (if applicable)
+
+## Author
+Arafat Hossain Rupok
